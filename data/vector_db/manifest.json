@@ -1,0 +1,62 @@
+{
+  "murf_ai_resume.pdf": [
+    {
+      "page_content": "Kapuram Nitheesh Reddy (cid:131) +91-8247504294\nAndhra Pradesh, India # knr2092004@gmail.com\nIntegrated M.Tech in Computer Science and Engineering § github.com/NitheeshReddyK\nVellore Institute of Technology (cid:239) linkedin.com/in/nitheeshreddyk\nProfessional Summary\nFinal-year Computer Science student with strong foundations in Python, AI/ML, and speech technologies. Familiar\nwith developing intelligent applications using deep learning, APIs, and modern AI frameworks, with knowledge of\nspeech recognition, data structures, and problem-solving. Passionate about building scalable voice-enabled systems\nand advancing conversational AI solutions at Murf AI.\nEducation\n• Integrated M.Tech in Computer Science and Engineering 2022-2027\nVellore Institute of Technology CGPA: 7.94\n• HSC - Higher Secondary Certificate 2020-2022\nMasters Junior College Aggregate: 95.5%\n• SSLC - Secondary School Certificate 2020\nSri Chaitanya School Percentage: 100%\nProjects\nCrop Connect – AI-Driven AgriTech Platform for Crop Health Monitoring\n•\nA comprehensive agricultural platform integrating AI-powered disease detection and secure service delivery.\n– Built a secure digital infrastructure for agricultural service management with role-based access control.\n– Deployed AI-powered image recognition models for early-stage identification of plant diseases and pest infestations.\n– Designed RESTful APIs with authentication and authorization to ensure secure inter-service communication.\n– Technologies Used: Python, TensorFlow/PyTorch, REST APIs, Flask/Django, Computer Vision, Cloud Infrastructure.\nARGUS – IoT-Enabled Hybrid Anti-Surveillance System using ESP32\n•\nA multi-layered security system designed to detect hidden surveillance devices using RF and thermal analysis.\n– Designed the system using RF Sniffing and Thermal Anomaly Profiling for hidden surveillance detection.\n– Implemented RF signal processing techniques to identify unauthorized wireless transmissions and suspicious devices.",
+      "metadata": {
+        "source": "C:\\Users\\knr20\\AppData\\Local\\Temp\\tmpopw8fsbx.pdf",
+        "page": 1,
+        "doc_id": "murf_ai_resume.pdf"
+      }
+    },
+    {
+      "page_content": "ARGUS – IoT-Enabled Hybrid Anti-Surveillance System using ESP32\n•\nA multi-layered security system designed to detect hidden surveillance devices using RF and thermal analysis.\n– Designed the system using RF Sniffing and Thermal Anomaly Profiling for hidden surveillance detection.\n– Implemented RF signal processing techniques to identify unauthorized wireless transmissions and suspicious devices.\n– Applied proactive threat detection and vulnerability assessment concepts in real-world security scenarios.\n– Technologies Used: Arduino IDE, ESP32, MLX90614, BLE, IoT, RF Signal Processing, Thermal Imaging,\nPython, Android Studio.\nFeature-Preserving Image Compression for Plant Disease Detection\n•\nAn image compression project exploring storage reduction while retaining disease-relevant visual features for classification.\n– Developed an image compression project using Vector Quantization and K-Means clustering to reduce plant disease\nimage storage while preserving relevant color and texture patterns.\n– Trained a lightweight CNN for multi-class plant disease classification across 38 categories, with promising accuracy\non compressed images and around 76% storage reduction.\n– Evaluated compression quality using PSNR (31 dB) and SSIM metrics, with results suggesting minimal degradation\nin detection performance compared to uncompressed images.\n– Technologies Used: Python, TensorFlow, OpenCV, NumPy, Scikit-learn, CNN, Computer Vision, Image Processing.\nCaption Craft – Deep Learning Based Speech-to-Text System\n•\nAn end-to-end speech recognition system converting audio input to text using deep learning.\n– Developed a speech recognition system to convert .wav audio files into text using deep learning techniques.\n– Implemented a Bi-LSTM model with CTC loss for sequence-based speech transcription, trained on Indian-accent\nspeech datasets with a Word Error Rate of ∼11%.\n– Performed audio preprocessing using Mel Spectrogram feature extraction and normalization to improve model",
+      "metadata": {
+        "source": "C:\\Users\\knr20\\AppData\\Local\\Temp\\tmpopw8fsbx.pdf",
+        "page": 1,
+        "doc_id": "murf_ai_resume.pdf"
+      }
+    },
+    {
+      "page_content": "– Developed a speech recognition system to convert .wav audio files into text using deep learning techniques.\n– Implemented a Bi-LSTM model with CTC loss for sequence-based speech transcription, trained on Indian-accent\nspeech datasets with a Word Error Rate of ∼11%.\n– Performed audio preprocessing using Mel Spectrogram feature extraction and normalization to improve model\ninput quality.\n– Built a React.js frontend with a Python FastAPI backend for uploading audio files and displaying transcription\nresults.\n– Technologies Used: Python, TensorFlow/Keras, FastAPI, React.js, Bi-LSTM, CTC Loss, Mel Spectrogram.",
+      "metadata": {
+        "source": "C:\\Users\\knr20\\AppData\\Local\\Temp\\tmpopw8fsbx.pdf",
+        "page": 1,
+        "doc_id": "murf_ai_resume.pdf"
+      }
+    },
+    {
+      "page_content": "Certifications and Achievements\nAzure AI Fundamentals- Microsoft Certified\n•\nNetworks Basics- Cisco Networking Academy\n•\nAI Upskilling Certificate - Technical Foundation- Qualcomm Academy\n•\nData Structures and Algorithms- GeeksforGeeks\n•\nGreedy Algorithm- Great Learning Academy\n•\nIntroduction to Cybersecurity- Cisco Networking Academy\n•\nTechnical Skills and Interests\nLanguages: Python, Java\nTools & Platforms: Notion, MS Office – Excel, Git-VCS, GitHub, Docker, Android Studio, Linux, Jupyter\nNotebook, VS Code, Apache NetBeans\nAI Engineering: FastAPI, RAG pipelines, SQL, Caching, Data Structures\nGenAI: Gemini CLI, Claude Code, Google’s AntiGravity\nSoftware Engineering: Software Development Life Cycle, Software Project Management, Familiar with Notion for\nproject tracking and task management, Agile methodologies\nSoft Skills: Problem Solving, Analytical Thinking, Self-Learning, Presentation, Adaptability, Collaborative Team\nPlayer, Research & Innovation",
+      "metadata": {
+        "source": "C:\\Users\\knr20\\AppData\\Local\\Temp\\tmpopw8fsbx.pdf",
+        "page": 2,
+        "doc_id": "murf_ai_resume.pdf"
+      }
+    }
+  ],
+  "big_data_analytics_with_r_hadoop-vap.pdf": [
+    {
+      "page_content": "ABOUT VIT ABOUT SITE\nVellore Institute of Technology (VIT) was The School offers programmes related to\nfounded in 1984 as Vellore Engineering Information Technology, Software\nCollege by the Chancellor Dr. G. Engineering, Computer Applications and\nViswanathan. From its humble beginning, Domain Specific Applications. It imparts\nthe institution has grown exponentially to the knowledge and skills required for the\nthat of having more than 33,000 students at students to become competent and excel in\nOne Day National Work Shop\npresent. Students from all over India and the broader domain of Information\non\nmore than 50 countries are studying at Technology and allied disciplines. The\nBig Data Analytics with R and Hadoop\nVIT. University status was conferred in School always strives to keep its curricula\n2001 by MHRD Govt. of India in updated with the recent technological\nth\n14 September 2019\nrecognition of its excellence in academics, advancements and best practices of the IT\nresearch and extracurricular initiatives. industry. The School has strong linkages\nCurrently, VIT has 4 campuses – in with leading IT companies and research\nVellore, Chennai, Amaravati (AP) and organizations. Postgraduate and Research\nBhopal (MP). The National Institutional Programmes of the School provides ample\nRanking Framework (NIRF) of the opportunities for the students to explore\nMHRD, Government of India, has emerging technologies and do resultidentified VIT as the best Private oriented research.\nEngineering Institution in India in the year\n2016 and 2017. VIT has gone for\naccreditation by NAAC [India], IET [UK], Topics Covered\nand ABET [USA] and follows world class\n Getting Ready to Use R and Hadoop\nacademic processes. VIT is the first and\n Writing Hadoop Map Reduce\nonly University in India to get 4 star rating\nPrograms\nfrom QS, the world universities ranking\nOrganised by\n Integrating R and Hadoop\norganization. The Industry consortium",
+      "metadata": {
+        "source": "C:\\Users\\knr20\\AppData\\Local\\Temp\\tmp4fzsxsv2.pdf",
+        "page": 1,
+        "doc_id": "big_data_analytics_with_r_hadoop-vap.pdf"
+      }
+    },
+    {
+      "page_content": "accreditation by NAAC [India], IET [UK], Topics Covered\nand ABET [USA] and follows world class\n Getting Ready to Use R and Hadoop\nacademic processes. VIT is the first and\n Writing Hadoop Map Reduce\nonly University in India to get 4 star rating\nPrograms\nfrom QS, the world universities ranking\nOrganised by\n Integrating R and Hadoop\norganization. The Industry consortium\nFICCI, has declared VIT as the “University  Using Hadoop Streaming with R\nSchool of Information Technology and\nof the Year 2016”, in India. VIT has also\n Learning Data Analytics with R and\nEngineering,\nbeen ranked in the top 201 -250 in QS\nHadoop Vellore Institute of Technology, Vellore\nBRICS Ranking.\n Understanding Big Data Analysis with\nMachine Learning",
+      "metadata": {
+        "source": "C:\\Users\\knr20\\AppData\\Local\\Temp\\tmp4fzsxsv2.pdf",
+        "page": 1,
+        "doc_id": "big_data_analytics_with_r_hadoop-vap.pdf"
+      }
+    },
+    {
+      "page_content": "Who can apply? Chief Patron\nDr.G.Viswanathan, Chancellor\nUG & PG Students, Research scholars and\nFaculty members. Patrons\nShri.Sankar Vishwanathan, Vice President\nRegistration Fee: Rs.500/- Dr.Sekar Vishwanathan , Vice President\nOne Day National Work Shop\nShri.G.V.Selvam, Vice President\non\nCertificate will be issued to all the\nDr.Sandhya Pentareddy, Executive\nBig Data Analytics with R and Hadoop\nparticipants. Numbers of seats is limited Director\nth\n14 September 2019\nand are allotted on first come first serve Dr.Anand A Samuel, Vice Chancellor\nDr.S.Narayanan, Pro-Vice Chancellor\nbasis.\nImportant Date Advisor\nDr. B K Tripathy\nLast date for the receipt of application:\nDean\nSchool of Information Technology and\n12-09-2019\nEngineering,\nVellore Institute of Technology, Vellore\nRegistration Procedure\nRegistration for the workshop can be made Co-ordinators\nby paying the fee online using the Dr.R.Sujatha, SITE\nfollowing link: http://info.vit.ac.in/Events- Dr.S.L. Aarthy, SITE\nVIT/Big-Data-Analytics-R-Hadoop/apply.asp\nContact\nWorkshop Venue & Time\nDr.R. Sujatha\nSJT107 - 10:00 AM to 5:00 PM Phone No: +91-9943559395\nEmail ID: r.sujatha@vit.ac.in\nResource Person\nMr. M. N. Suresh Dr.S.L. Aarthy\nLemuria Technologies Limited.\nPhone No: +91-9600033077\nEmail ID: aarthy.sl@vit.ac.in",
+      "metadata": {
+        "source": "C:\\Users\\knr20\\AppData\\Local\\Temp\\tmp4fzsxsv2.pdf",
+        "page": 2,
+        "doc_id": "big_data_analytics_with_r_hadoop-vap.pdf"
+      }
+    }
+  ]
+}

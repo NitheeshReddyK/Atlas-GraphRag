@@ -1,0 +1,39 @@
+# ── Virtual Environments ──────────────────────────────────────────────────────
+venv/
+venv311/
+.venv/
+env/
+
+# ── Python cache ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Environment / Secrets ─────────────────────────────────────────────────────
+.env
+*.env
+
+# ── FAISS vector index (large binary files, regenerate on setup) ──────────────
+data/vector_db/index.faiss
+data/vector_db/index.pkl
+
+# ── Uploaded / processed data ─────────────────────────────────────────────────
+data/pdfs/
+data/processed/
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+logs/
+*.log
+
+# ── OS junk ───────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDEs ──────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.user
